@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Text</title>
+    <script>
+        function myFunction(){
+        document.getElementById("change").innerHTML = "My Name is Tazmilur";
+
+        }
+
+
+
+    </script>
+
+    <style>
+
+        button{
+            background-color: aqua;
+            padding: 15px 20px;
+            border: none;
+            color: #000;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.5rem;
+
+        }
+
+#change{
+    background-color: yellow;
+    padding: 10px;
+    text-align: center;
+    font-size: 2rem;
+}
+
+
+
+    </style>
+</head>
+<body>
+
+
+<h1>Change HTMl Content</h1>
+<p id="change"> What is your Name</p>
+
+
+<button  onclick="myFunction()">Change Name</button>
+
+
+
+
+
+
+
+
+
+
+
+    
+</body>
+</html>

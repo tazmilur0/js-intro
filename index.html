@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    
+<section class="light-switch">
+    <button onclick="document.getElementById('button').src='./light-on.gif'">Light on</button>
+    <img id="button" src="./off.png" alt="">
+    <button onclick="document.getElementById('button').src='./off.png'">Light off</button>
+</section>
+
+<p>Name <span id="demo"></span></p>
+
+
+<button onclick=" myFun()">Click Me</button>
+
+
+
+
+
+
+
+<script src="./intro.js"></script>
+<script>
+
+
+function myFun(){
+    document.getElementById("demo").innerText ='This is Tazmilur';
+}
+
+
+
+</script>
+</body>
+</html>
